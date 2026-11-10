@@ -1,6 +1,6 @@
 # Mining Layers (FS25)
 
-> **FS25 patch 1.24:** update to **1.7.4.0**. It works again with the new game version. **No new Download Key needed.** [Release notes](../../releases/tag/1.7.4.0)
+> **Mining Layers 1.9 is out:** Dynamic Paydirt across the whole map and a 25 cm transition band between layers. Your Download Key keeps working. **The official download is only on [fsmodworks.com](https://fsmodworks.com/en/mods/mining-layers).**
 
 [![Download](https://img.shields.io/badge/⬇%20Download-fsmodworks.com-2d8a4e?style=for-the-badge)](https://fsmodworks.com/en/mods/mining-layers)
 [![Languages](https://img.shields.io/badge/in--game-EN%20·%20DE%20·%20FR%20·%20PL%20·%20IT%20·%20PT%20·%20ES-2d8a4e?style=for-the-badge)](#)
